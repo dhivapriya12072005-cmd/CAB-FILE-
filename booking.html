@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap"></noscript>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Book a Cab | One Way, Round Trip &amp; Airport Taxi | Priya Travels</title>
+  <meta content="Book a one-way drop, round trip or airport taxi with Priya Travels. Enter your trip and send your booking on WhatsApp." name="description"/>
+  <meta content="#16723b" name="theme-color"/>
+  <link href="assets/style.css?v=20261128v19" rel="stylesheet"/>
+  
+   <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script src="assets/site-config.js?v=20261128v19"></script>
+  <script src="assets/contact-float.js?v=20261128v19" defer></script>
+  <script src="assets/site-v9.js?v=20261128v19" defer></script>
+</head>
+ <body class="home-page booking-page">
+  <!-- NAVIGATION -->
+  <div class="nav-wrap">
+   <nav class="nav container" aria-label="Main">
+    <a class="brand brand-image-link" href="index.html" aria-label="Priya Travels home"><img class="site-logo-image" src="assets/priya-travels-logo.webp" alt="Priya Travels logo" width="1536" height="1024"></a>
+    <button aria-label="Toggle navigation" class="menu-btn" type="button" onclick="navToggle()">&#9776;</button>
+    <div class="navlinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <div class="nav-dd"><button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="dd-services">Services<span class="nav-dd-chev" aria-hidden="true"></span></button><div class="nav-dd-menu" id="dd-services"><a href="services.html"><span class="dd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="7" width="17" height="12.5" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/></svg></span><span><strong>Our Services</strong><small>One-way, round trip &amp; airport</small></span></a><a href="fleet.html"><span class="dd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16.5h14M4 16.5v-4l2-5.2A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.3l2 5.2v4"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M4.5 12h15"/></svg></span><span><strong>Our Fleet</strong><small>Sedan, Etios, SUV &amp; Innova</small></span></a><a href="tariff.html"><span class="dd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5V4.5h8l9 9-8 8Z"/><circle cx="8" cy="9" r="1.4"/></svg></span><span><strong>Pricing</strong><small>Per-km fares &amp; allowances</small></span></a></div></div>
+      <div class="nav-dd"><button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="dd-explore">Explore<span class="nav-dd-chev" aria-hidden="true"></span></button><div class="nav-dd-menu" id="dd-explore"><a href="districts/index.html"><span class="dd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span><strong>Explore Districts</strong><small>All 38 Tamil Nadu districts</small></span></a><a href="routes/index.html"><span class="dd-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg></span><span><strong>Popular Routes</strong><small>Chennai, Madurai, Coimbatore &amp; more</small></span></a></div></div>
+      <a href="contact.html">Contact Us</a>
+      <a class="nav-book" href="booking.html">Book a cab <span aria-hidden="true">&nearrow;</span></a>
+    </div>
+   </nav>
+  </div>
+
+
+  <main>
+   <section class="booking-hero">
+    <div class="container">
+     <a class="dp-back" href="index.html">&larr; Home</a>
+     <div class="eyebrow">BOOK A CAB</div>
+     <h1>Plan your ride in a minute.</h1>
+     <p>Enter your trip and send your booking to Priya Travels on WhatsApp. No advance payment.</p>
+     <ul class="booking-hero-points"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.3 2.5 2.5 5-5.2"/></svg>One-way, round trip &amp; airport</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.3 2.5 2.5 5-5.2"/></svg>Driver allowance included</li></ul>
+    </div>
+   </section>
+   <section aria-label="Plan your taxi booking" class="booking-stage">
+    <div class="container">
+     <div class="booking-stage-heading">
+      <span class="eyebrow">
+       START WITH THE ROUTE
+      </span>
+      <h2>
+       Where would you like to go?
+      </h2>
+      <p>
+       Choose your trip type, share the journey details and select a cab.
+      </p>
+     </div>
+     <section aria-label="Book your ride" class="booking-shell scenic-booking booking-panel" id="booking">
+      <div class="booking-card">
+       <div class="booking-head">
+        <div class="booking-heading">
+         <span class="booking-overline">
+          YOUR NEXT JOURNEY STARTS HERE
+         </span>
+         <h2>
+          Book your ride
+         </h2>
+         <p>
+          Request your cab online on WhatsApp
+         </p>
+        </div>
+       </div>
+       <!-- TRIP TYPE -->
+       <div aria-label="Trip type" class="trip-toggle" role="group">
+        <button class="selected" data-trip="oneway" type="button">
+         One way
+        </button>
+        <button data-trip="round" type="button">
+         Round trip
+        </button>
+       </div>
+       <form id="bookingForm">
+        <input id="tripType" type="hidden" value="oneway"/>
+        <div class="form-grid scenic-form-grid">
+         <div class="field">
+          <label for="customerName">
+           FULL NAME
+           <i>
+            *
+           </i>
+          </label>
+          <input autocomplete="name" id="customerName" placeholder="Your full name" required=""/>
+         </div>
+         <div class="field">
+          <label for="phone">
+           MOBILE NUMBER
+           <i>
+            *
+           </i>
+          </label>
+          <input autocomplete="tel" id="phone" placeholder="+91 Mobile number" required="" type="tel"/>
+         </div>
+         <div class="field wide location-field loc-field" data-loc="pickup">
+          <label for="pickup">
+           PICKUP LOCATION
+           <i>
+            *
+           </i>
+          </label>
+          <span class="field-symbol pickup-symbol">
+           ●
+          </span>
+          <div class="loc-box"><input autocomplete="off" id="pickup" name="pickup" placeholder="Pickup city / airport" required="" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="pickupList" autocapitalize="words" spellcheck="false" enterkeyhint="search" maxlength="150"/><button type="button" class="loc-clear" aria-label="Clear pickup location" hidden>&#10005;</button></div>
+          <div class="loc-list" id="pickupList" role="listbox" aria-label="Pickup location suggestions" hidden></div>
+          <p class="loc-status" aria-live="polite"></p>
+         </div>
+         <div class="field wide location-field loc-field" data-loc="drop">
+          <label for="drop">
+           DROP LOCATION
+           <i>
+            *
+           </i>
+          </label>
+          <span class="field-symbol drop-symbol">
+           ●
+          </span>
+          <div class="loc-box"><input autocomplete="off" id="drop" name="drop" placeholder="Destination city / airport" required="" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="dropList" autocapitalize="words" spellcheck="false" enterkeyhint="search" maxlength="150"/><button type="button" class="loc-clear" aria-label="Clear drop location" hidden>&#10005;</button></div>
+          <div class="loc-list" id="dropList" role="listbox" aria-label="Drop location suggestions" hidden></div>
+          <p class="loc-status" aria-live="polite"></p>
+         </div>
+         <div class="field">
+          <label for="travelDate">
+           PICKUP DATE
+           <i>
+            *
+           </i>
+          </label>
+          <input id="travelDate" required="" type="date"/>
+         </div>
+         <div class="field">
+          <label for="travelTime">
+           PICKUP TIME
+           <i>
+            *
+           </i>
+          </label>
+          <select id="travelTime" name="travelTime" required="">
+           <option value="">Select pickup time</option>
+           <optgroup label="Night (12 AM – 5:30 AM)">
+            <option value="00:00">12:00 AM</option>
+            <option value="00:30">12:30 AM</option>
+            <option value="01:00">1:00 AM</option>
+            <option value="01:30">1:30 AM</option>
+            <option value="02:00">2:00 AM</option>
+            <option value="02:30">2:30 AM</option>
+            <option value="03:00">3:00 AM</option>
+            <option value="03:30">3:30 AM</option>
+            <option value="04:00">4:00 AM</option>
+            <option value="04:30">4:30 AM</option>
+            <option value="05:00">5:00 AM</option>
+            <option value="05:30">5:30 AM</option>
+           </optgroup>
+           <optgroup label="Morning (6 AM – 11:30 AM)">
+            <option value="06:00">6:00 AM</option>
+            <option value="06:30">6:30 AM</option>
+            <option value="07:00">7:00 AM</option>
+            <option value="07:30">7:30 AM</option>
+            <option value="08:00">8:00 AM</option>
+            <option value="08:30">8:30 AM</option>
+            <option value="09:00">9:00 AM</option>
+            <option value="09:30">9:30 AM</option>
+            <option value="10:00">10:00 AM</option>
+            <option value="10:30">10:30 AM</option>
+            <option value="11:00">11:00 AM</option>
+            <option value="11:30">11:30 AM</option>
+           </optgroup>
+           <optgroup label="Afternoon (12 PM – 5:30 PM)">
+            <option value="12:00">12:00 PM</option>
+            <option value="12:30">12:30 PM</option>
+            <option value="13:00">1:00 PM</option>
+            <option value="13:30">1:30 PM</option>
+            <option value="14:00">2:00 PM</option>
+            <option value="14:30">2:30 PM</option>
+            <option value="15:00">3:00 PM</option>
+            <option value="15:30">3:30 PM</option>
+            <option value="16:00">4:00 PM</option>
+            <option value="16:30">4:30 PM</option>
+            <option value="17:00">5:00 PM</option>
+            <option value="17:30">5:30 PM</option>
+           </optgroup>
+           <optgroup label="Evening (6 PM – 11:30 PM)">
+            <option value="18:00">6:00 PM</option>
+            <option value="18:30">6:30 PM</option>
+            <option value="19:00">7:00 PM</option>
+            <option value="19:30">7:30 PM</option>
+            <option value="20:00">8:00 PM</option>
+            <option value="20:30">8:30 PM</option>
+            <option value="21:00">9:00 PM</option>
+            <option value="21:30">9:30 PM</option>
+            <option value="22:00">10:00 PM</option>
+            <option value="22:30">10:30 PM</option>
+            <option value="23:00">11:00 PM</option>
+            <option value="23:30">11:30 PM</option>
+           </optgroup>
+          </select>
+         </div>
+         <div class="field">
+          <label for="passengers">
+           PASSENGERS
+           <i>
+            *
+           </i>
+          </label>
+          <select id="passengers" name="passengers" required="">
+           <option value="">Number of passengers</option>
+           <option value="1">1 passenger</option>
+           <option value="2">2 passengers</option>
+           <option value="3">3 passengers</option>
+           <option value="4">4 passengers</option>
+           <option value="5">5 passengers</option>
+           <option value="6">6 passengers</option>
+           <option value="7">7 passengers</option>
+          </select>
+         </div>
+         <div class="field return-field" style="display:none">
+          <label for="returnDate">
+           RETURN DATE
+           <i>
+            *
+           </i>
+          </label>
+          <input id="returnDate" type="date"/>
+         </div>
+        </div>
+        <div class="field wide requirement-field">
+         <label for="customerRequirement">YOUR REQUIREMENT</label>
+         <textarea id="customerRequirement" name="customerRequirement" rows="3" placeholder="Tell us what you need (extra luggage, child seat, preferred route, special instructions, etc.)"></textarea>
+         <small class="requirement-hint">Share any special requests or travel requirements. This is optional.</small>
+        </div>
+        <!-- CAB SELECTION -->
+        <div class="cab-section">
+         <div class="cab-title">
+          <label>
+           SELECT YOUR CAB
+          </label>
+          <span>
+           Choose your preferred vehicle
+          </span>
+         </div>
+         <div class="cab-options">
+          <button aria-pressed="true" class="cab-option selected" data-vehicle="Sedan" type="button">
+           <span class="cab-rate">
+            ₹15
+            <small>
+             / km*
+            </small>
+           </span>
+           <span aria-hidden="true" class="cab-art cab-art-sedan">
+            <img alt="" decoding="async" loading="lazy" src="assets/vehicles/sedan.webp"/>
+           </span>
+           <strong>
+            SEDAN
+           </strong>
+           <small>
+            Comfort &middot; 4 seats
+           <small class="driver-batta">Driver batta ₹400/day</small>
+           </small>
+          </button>
+          <button aria-pressed="false" class="cab-option" data-vehicle="Etios" type="button">
+           <span class="cab-rate">
+            ₹15
+            <small>
+             / km*
+            </small>
+           </span>
+           <span aria-hidden="true" class="cab-art cab-art-etios">
+            <img alt="" decoding="async" loading="lazy" src="assets/vehicles/etios.webp"/>
+           </span>
+           <strong>
+            ETIOS
+           </strong>
+           <small>
+            Compact &middot; 4 seats
+           <small class="driver-batta">Driver batta ₹400/day</small>
+           </small>
+          </button>
+          <button aria-pressed="false" class="cab-option" data-vehicle="SUV" type="button">
+           <span class="cab-rate">
+            ₹20
+            <small>
+             / km*
+            </small>
+           </span>
+           <span aria-hidden="true" class="cab-art cab-art-suv">
+            <img alt="" decoding="async" loading="lazy" src="assets/vehicles/suv.webp"/>
+           </span>
+           <strong>
+            SUV
+           </strong>
+           <small>
+            Space &middot; 6/7 seats
+           <small class="driver-batta">Driver batta ₹400/day</small>
+           </small>
+          </button>
+          <button aria-pressed="false" class="cab-option" data-vehicle="Innova Crysta" type="button">
+           <span class="cab-rate">
+            ₹20
+            <small>
+             / km*
+            </small>
+           </span>
+           <span aria-hidden="true" class="cab-art cab-art-innova">
+            <img alt="" decoding="async" loading="lazy" src="assets/vehicles/innova.webp"/>
+           </span>
+           <strong>
+            INNOVA
+           </strong>
+           <small>
+            Premium &middot; 6/7 seats
+           <small class="driver-batta">Driver batta ₹400/day</small>
+           </small>
+          </button>
+         </div>
+         <select aria-label="Preferred vehicle" class="vehicle-accessible" id="vehicle">
+          <option>
+           Sedan
+          </option>
+          <option>
+           Etios
+          </option>
+          <option>
+           SUV
+          </option>
+          <option>
+           Innova Crysta
+          </option>
+         </select>
+         <p class="rate-disclaimer">
+          *Indicative starting rates only. Driver batta is ₹400 per day for all vehicles.
+                  Tolls, parking and other applicable charges are extra. Final fare
+                  and vehicle availability are confirmed by Priya Travels.
+         </p>
+        </div>
+        <p class="form-error" hidden="" id="formError">
+        </p>
+        <div class="booking-bottom">
+         <span>
+          <b>
+           &checkmark;
+          </b>
+          No advance payment required to submit a request
+         </span>
+         <button type="submit">
+          Get Estimation
+          <span>
+           &nearrow;
+          </span>
+         </button>
+        </div>
+       </form>
+      </div>
+     </section>
+    </div>
+   </section>
+   <section class="section booking-journey" aria-labelledby="bjTitle">
+    <div class="container">
+     <div class="section-head">
+      <div class="eyebrow">YOUR BOOKING JOURNEY</div>
+      <h2 id="bjTitle">Six simple steps to your ride.</h2>
+      <p>From choosing your route to a confirmed cab on WhatsApp, in a couple of minutes.</p>
+     </div>
+     <ol class="bj-grid">
+      <li class="bj-step" style="--i:0">
+       <span class="bj-num">01</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+       <strong>Enter pickup & drop</strong>
+       <p>Use your current location for pickup and pick a drop from the suggestions.</p>
+      </li>
+      <li class="bj-step" style="--i:1">
+       <span class="bj-num">02</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+       <strong>Choose date & time</strong>
+       <p>Pick your travel date, pickup time and a return date for round trips.</p>
+      </li>
+      <li class="bj-step" style="--i:2">
+       <span class="bj-num">03</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16.5h14M4 16.5v-4l2-5.2A2 2 0 0 1 7.9 6h8.2a2 2 0 0 1 1.9 1.3l2 5.2v4"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M4.5 12h15"/></svg></span>
+       <strong>Select your vehicle</strong>
+       <p>Sedan, Etios, SUV or Innova Crysta for your group and luggage.</p>
+      </li>
+      <li class="bj-step" style="--i:3">
+       <span class="bj-num">04</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></svg></span>
+       <strong>Review details & fare</strong>
+       <p>Your booking opens in WhatsApp, ready to send. Our team confirms the fare.</p>
+      </li>
+      <li class="bj-step" style="--i:4">
+       <span class="bj-num">05</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.7A8 8 0 1 1 8.4 18.6Z"/><path d="M9.2 8.6c.3 2.7 3 5.4 5.6 5.8l1-1.3-1.8-1-.8.7a4.2 4.2 0 0 1-2-2l.7-.8-1-1.8Z"/></svg></span>
+       <strong>Send via WhatsApp</strong>
+       <p>Your booking details are filled in for you. Just press Send.</p>
+      </li>
+      <li class="bj-step" style="--i:5">
+       <span class="bj-num">06</span>
+       <span class="bj-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.3 2.5 2.5 5-5.2"/></svg></span>
+       <strong>Get confirmation</strong>
+       <p>Priya Travels confirms the cab, driver and pickup on WhatsApp.</p>
+      </li>
+     </ol>
+    </div>
+   </section>
+  </main>
+  <!-- FOOTER -->
+  <footer class="footer footer-v8">
+   <div class="container">
+    <div class="footer-grid">
+     <div class="footer-brand">
+      <a class="brand brand-image-link" href="index.html" aria-label="Priya Travels home"><img class="site-logo-image" src="assets/priya-travels-logo.webp" alt="Priya Travels logo" width="1536" height="1024"></a>
+      <p>One-way drops, round trips and airport transfers across all 38 districts of Tamil Nadu and nearby states.</p>
+      <div class="footer-contact">
+       <a class="fc-wa" href="https://wa.me/919454513221?text=Hello%20Priya%20Travels%2C%20I%20would%20like%20to%20book%20a%20taxi." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.7A8 8 0 1 1 8.4 18.6Z"/><path d="M9.2 8.6c.3 2.7 3 5.4 5.6 5.8l1-1.3-1.8-1-.8.7a4.2 4.2 0 0 1-2-2l.7-.8-1-1.8Z"/></svg><span>WhatsApp</span></a>
+       <a class="fc-call" href="tel:+919454513221"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.1.4 2.3.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1Z"/></svg><span>+91 94545 13221</span></a>
+      </div>
+     </div>
+     <div>
+      <h4>Explore</h4>
+      <a href="booking.html">Book a cab</a>
+      <a href="about.html">About us</a>
+      <a href="services.html">Services</a>
+      <a href="fleet.html">Our fleet</a>
+      <a href="tariff.html">Pricing</a>
+      <a href="districts/index.html">Explore districts</a>
+      <a href="routes/index.html">Popular routes</a>
+      <a href="contact.html">Contact</a>
+     </div>
+     <div>
+      <h4>Travel with us</h4>
+      <a href="booking.html">One-way drop</a>
+      <a href="booking.html?type=round">Round trip</a>
+      <a href="booking.html?type=airport">Airport transfer</a>
+      <a href="photo-credits.html">Photo credits</a>
+     </div>
+    </div>
+    <div class="footer-districts">
+     <h4>Explore Tamil Nadu Districts</h4>
+     <nav class="fd-list" aria-label="Tamil Nadu districts"><a href="districts/ariyalur.html">Ariyalur</a><a href="districts/chengalpattu.html">Chengalpattu</a><a href="districts/chennai.html">Chennai</a><a href="districts/coimbatore.html">Coimbatore</a><a href="districts/cuddalore.html">Cuddalore</a><a href="districts/dharmapuri.html">Dharmapuri</a><a href="districts/dindigul.html">Dindigul</a><a href="districts/erode.html">Erode</a><a href="districts/kallakurichi.html">Kallakurichi</a><a href="districts/kancheepuram.html">Kancheepuram</a><a href="districts/kanyakumari.html">Kanniyakumari</a><a href="districts/karur.html">Karur</a><a href="districts/krishnagiri.html">Krishnagiri</a><a href="districts/madurai.html">Madurai</a><a href="districts/mayiladuthurai.html">Mayiladuthurai</a><a href="districts/nagapattinam.html">Nagapattinam</a><a href="districts/namakkal.html">Namakkal</a><a href="districts/the-nilgiris.html">Nilgiris</a><a href="districts/perambalur.html">Perambalur</a><a href="districts/pudukkottai.html">Pudukkottai</a><a href="districts/ramanathapuram.html">Ramanathapuram</a><a href="districts/ranipet.html">Ranipet</a><a href="districts/salem.html">Salem</a><a href="districts/sivaganga.html">Sivaganga</a><a href="districts/tenkasi.html">Tenkasi</a><a href="districts/thanjavur.html">Thanjavur</a><a href="districts/theni.html">Theni</a><a href="districts/thoothukudi.html">Thoothukudi</a><a href="districts/trichy.html">Tiruchirappalli</a><a href="districts/tirunelveli.html">Tirunelveli</a><a href="districts/tirupathur.html">Tirupathur</a><a href="districts/tiruppur.html">Tiruppur</a><a href="districts/tiruvallur.html">Tiruvallur</a><a href="districts/tiruvannamalai.html">Tiruvannamalai</a><a href="districts/tiruvarur.html">Tiruvarur</a><a href="districts/vellore.html">Vellore</a><a href="districts/viluppuram.html">Viluppuram</a><a href="districts/virudhunagar.html">Virudhunagar</a></nav>
+    </div>
+    <div class="copyright">
+     <span>&copy; 2026 Priya Travels. All rights reserved.</span>
+     <span class="legal-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a></span>
+     <span>Fares, tolls and availability are confirmed on WhatsApp before your trip.</span>
+    </div>
+   </div>
+  </footer>
+  <script src="assets/app.js?v=20261128v19"></script>
+  <script src="assets/location-autocomplete.js?v=20261128v19" defer></script>
+  <script src="assets/drive-time.js?v=20261128v19" defer></script>
+  <script src="assets/booking-direct.js?v=20261128v19" defer></script>
+  <script src="assets/booking-backend.js?v=20261128v19" defer></script>
+  <script src="assets/home-extras.js?v=20261128v19" defer></script>
+ </body>
+</html>

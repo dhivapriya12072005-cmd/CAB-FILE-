@@ -1,0 +1,10 @@
+{
+  "name": "priya-travels",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Priya Travels website. Booking backend: one Netlify Function that emails each booking (no database, no payment).",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}

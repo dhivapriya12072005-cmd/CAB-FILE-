@@ -1,0 +1,12 @@
+# cPanel / Hostinger (Apache): send /api/bookings to the PHP backend. Netlify ignores this file.
+RewriteEngine On
+RewriteRule ^api/bookings/?$ api/bookings.php [L]
+RewriteRule ^api/route/?$ api/route.php [QSA,L]
+<Files "config.php">
+  Require all denied
+</Files>
+
+# Setup notes are for the owner only — do not serve them to visitors
+<FilesMatch "^(README.*|.*\.txt|package\.json|netlify\.toml)$">
+  Require all denied
+</FilesMatch>
